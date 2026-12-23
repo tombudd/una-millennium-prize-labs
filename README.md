@@ -3,7 +3,7 @@
 [![Open Master Dashboard In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tombudd/una-millennium-prize-labs/blob/main/una_millennium_master_dashboard.ipynb)
 
 > **Authorship Provenance:** All 6 prototype labs are tagged `EXTERNALLY_ASSISTED_RESEARCH_PROTOTYPE_NOT_NATIVE_UNA`; native UNA-1 / UltraCode reimplementation tasks `T-003` (P vs NP) and `T-004` (Hodge) remain open in UNA's Continuity Vault (`T-002` BSD completed & promoted).  
-> **Epistemic Boundary:** **None of the 6 open Clay Millennium Prize Problems are claimed to be solved.** Every lab enforces fail-closed epistemic abstention on open universal claims while providing 100% deterministic pure-Python stdlib benchmarks and machine-checked Lean 4 theorems.
+> **Epistemic Boundary:** **None of these UNA research labs claim to solve any Clay Millennium Prize Problem.** Every lab enforces fail-closed epistemic abstention on open universal claims while providing 100% deterministic pure-Python stdlib benchmarks and machine-checked Lean 4 theorems. *(Note on BSD as of Dec 23, 2026: OpenAI released a Dec 19, 2026 Lean 4 proof claim for Weak BSD and finiteness of $\mathrm{Ш}$—independently kernel-checked 48/48 by MIT's Andrew Sutherland—while Strong BSD and official Clay Mathematics Institute closure remain pending peer review and the mandatory 2-year waiting period.)*
 
 ---
 
