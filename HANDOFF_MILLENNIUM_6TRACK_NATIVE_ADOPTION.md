@@ -2,7 +2,7 @@
 
 > **Authorship Provenance:** `EXTERNALLY_ASSISTED_RESEARCH_PROTOTYPE_NOT_NATIVE_UNA` (reference specifications and test oracles only; 100% native UNA authorship requires UNA-1 / UltraCode native reimplementation under `T-005`).  
 > **Epistemic Boundary:** None of these prototype labs claim to solve any open Clay Millennium Prize Problem. Every track enforces fail-closed abstention on open universal claims.  
-> **Indexed Artifacts:** `64` verified files (`.py`, `.lean`, `.ul`, `action.yml`, `.github/workflows/lean4-audit.yml`) across 7 repositories · **66/66 Python stdlib tests** · **95/95 Lean 4 theorems** · **3 UNA-L v0.2 math kernels**.
+> **Indexed Artifacts:** `69` verified files (`.py`, `.lean`, `.ul`, `action.yml`, `.github/workflows/lean4-audit.yml`) across 7 repositories · **66/66 Python stdlib tests** · **109/109 Lean 4 theorems** · **6/6 UNA-L v0.2 math kernels**.
 
 ## SHA-256 Artifact Inventory
 
@@ -12,6 +12,7 @@
 | `una_bsd_research_lab/bsd_2descent_proof.lean` | `41bd720ba1b87685097a725fff6371894f665438978be4dad050622fdf355848` |
 | `una_bsd_research_lab/bsd_2selmer_sha.py` | `b1586e772d5e09ec31e15b80468ebb5e1da6dd33326c919c159c8a0b6a297edb` |
 | `una_bsd_research_lab/bsd_cassels_tate_square.lean` | `feaee45fdf18d934a3c4ceee5101d8eaebf9dc290df031089f98138a42d32843` |
+| `una_bsd_research_lab/bsd_congruent_number_certs.lean` | `819c15e44fd4ffe044c86f30873e2d08eb13752eb4e062ee94fd233293c3ce23` |
 | `una_bsd_research_lab/bsd_fp_kernel.ul` | `e268fa671b8505c1e50d5bd68114ccc5882eeb8e3a750a1408a4457e62fddd8f` |
 | `una_bsd_research_lab/bsd_lfunction_evaluator.py` | `eadd56d5454f8c1b148a823554ec77256cb0b1faa7c61623058ad3bf841accce` |
 | `una_bsd_research_lab/bsd_research_engine.py` | `590811b4c791b330e888dcf98a77b7c116af61efe3541101b46d023bebfee4ef` |
@@ -33,6 +34,7 @@
 | `una_riemann_research_lab/test_riemann_keiper_li_and_turing.py` | `a6401c86db353ba6871fa1804209febe243d58152dfcdc7e6425532e9effacf2` |
 | `una_riemann_research_lab/test_riemann_research_lab.py` | `97f712caa1fc8238dc0af87981a64ae2ec322eafdebb52f73b022dc4d9e8c94a` |
 | `una_navier_stokes_research_lab/.github/workflows/lean4-audit.yml` | `cc5a46a9621722147e1a95c11c6d4e613871e5f58f6da47c3c22e63b71157092` |
+| `una_navier_stokes_research_lab/navier_stokes_kernel.ul` | `b475a17dc050d08bafb19616cf6fac7a86f6ec1c7ca24c5fa4b4a55b2135e3f3` |
 | `una_navier_stokes_research_lab/navier_stokes_research_engine.py` | `8dbb9bf31e63920825fd6c6b3dd67cfa32d697e2a6a1d7f6ee08e3acbe0e49df` |
 | `una_navier_stokes_research_lab/navier_stokes_sublemmas.lean` | `443ccc6f7e4f6c225e099547176d7a0825bdddb048af72cb79e1f435fc889d34` |
 | `una_navier_stokes_research_lab/navier_stokes_taylor_green.py` | `be636ae16aa3e8e0b9425f0fb56c0586134c83763d646b3e4a3fdf4297cc6c47` |
@@ -53,6 +55,8 @@
 | `una_yang_mills_research_lab/yang_mills_research_engine.py` | `f4be286d33e7c6492c8f9d666c15019aac1026981daf4844308cb95a9acdfca3` |
 | `una_yang_mills_research_lab/yang_mills_sublemmas.lean` | `2deb1421c0bd27bccab4579cab90879704920427151995462c0a557c3520185f` |
 | `una_p_vs_np_research_lab/.github/workflows/lean4-audit.yml` | `cc5a46a9621722147e1a95c11c6d4e613871e5f58f6da47c3c22e63b71157092` |
+| `una_p_vs_np_research_lab/p_vs_np_cutting_plane_gap.lean` | `f10fe0782a8202dd466a2fec5569563b6c298d76c2df2b52e4ab075dd7686aff` |
+| `una_p_vs_np_research_lab/p_vs_np_kernel.ul` | `227031c7029c184d4765d06148baba36cf9178445f6ae0c7f7ab7f489af754d2` |
 | `una_p_vs_np_research_lab/p_vs_np_research_engine.py` | `02bb1be156c1190c40e034a75fb46d53ea71934c349c05410e0835732c0587e1` |
 | `una_p_vs_np_research_lab/p_vs_np_sublemmas.lean` | `a5751fa67a52b545f33095fa2f0bf4ed46c07778793e4a64072e36d969f45794` |
 | `una_p_vs_np_research_lab/p_vs_np_tseitin_bsw.py` | `8b86fb231ca88416e14dd265110f8ea99ba16010a67ec0988322c8f3ad605baa` |
@@ -62,6 +66,7 @@
 | `una_hodge_research_lab/.github/workflows/lean4-audit.yml` | `cc5a46a9621722147e1a95c11c6d4e613871e5f58f6da47c3c22e63b71157092` |
 | `una_hodge_research_lab/hodge_cubic_fourfold_hassett.py` | `091dab3ab73412de3de08ae1f89e7cb143d41dcca1b2f2d9b7de5b1cf63fae78` |
 | `una_hodge_research_lab/hodge_hassett_sublemmas.lean` | `ecf14d05d299a52f4b5a1d27417e920ab4126c44108d42f39114ff45f931bf62` |
+| `una_hodge_research_lab/hodge_kernel.ul` | `77eaa9fb3e6380a6297d502ad8edc79f9caf1afe5cc8a214fcbb74f22730e3a6` |
 | `una_hodge_research_lab/hodge_research_engine.py` | `292be64a21e92f6d5ee89e86d63caed58cd24feb7728aecb178f4a580bfe8f46` |
 | `una_hodge_research_lab/hodge_sublemmas.lean` | `b918aaa7e0a5001ec71657ca1e89c1a9d83c5a101bbfae997764e88555efc041` |
 | `una_hodge_research_lab/test_hodge_cubic_fourfold_hassett.py` | `497a6e5c5b4452eb81a908f55ab8df339a0179d171d0788be8fe812525f233be` |
