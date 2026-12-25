@@ -21,6 +21,10 @@ def _mock_fetcher(url: str):
         }
     if "api.github.com" in url:
         return {"full_name": "tombudd/una-lean4-proof-auditor", "default_branch": "main", "private": False}
+    if "loogle.lean-lang.org" in url:
+        return {"count": 494, "hits": [{"name": "WeierstrassCurve"}]}
+    if "inspirehep.net" in url:
+        return {"hits": {"total": 25, "hits": [{"id": "677192"}]}}
     if "lmfdb.org" in url:
         return {"data": [{"ainvs": [0, -1, 1, -10, -20], "conductor": 11, "bad_primes": [11]}]}
     raise ValueError(f"Unexpected URL: {url}")
@@ -34,6 +38,8 @@ class TestExternalOracleCrossVerifier(unittest.TestCase):
         self.assertEqual(rep["oeis_riemann_sigma"]["terms_compared"], 20)
         self.assertEqual(rep["oeis_riemann_prime_pi"]["terms_compared"], 20)
         self.assertTrue(rep["pdg_qcd_pi0_mass"]["all_match"])
+        self.assertTrue(rep["loogle_mathlib4"]["all_match"])
+        self.assertTrue(rep["inspire_hep_yang_mills"]["all_match"])
         self.assertTrue(rep["lmfdb_bsd_single"]["all_match"])
         self.assertEqual(len(rep["receipt_sha256"]), 64)
 

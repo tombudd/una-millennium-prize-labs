@@ -152,6 +152,40 @@ def cross_verify_github_auditor_repo(fetcher: FetchFn = default_fetch_json) -> D
     }
 
 
+def cross_verify_loogle_mathlib(fetcher: FetchFn = default_fetch_json) -> Dict[str, Any]:
+    """Cross-verify canonical Mathlib4 WeierstrassCurve definitions via Loogle API."""
+    url = "https://loogle.lean-lang.org/json?q=WeierstrassCurve"
+    payload = fetcher(url)
+    count = int(payload.get("count", 0))
+    hits = payload.get("hits", [])
+    names = [str(h.get("name", "")) for h in hits[:10]]
+    ok = count > 100 and any("WeierstrassCurve" in n for n in names)
+    return {
+        "oracle": "LOOGLE_MATHLIB4_API",
+        "query": "WeierstrassCurve",
+        "declarations_found": count,
+        "sample_declarations": names[:5],
+        "all_match": ok,
+    }
+
+
+def cross_verify_inspire_hep_yang_mills(fetcher: FetchFn = default_fetch_json) -> Dict[str, Any]:
+    """Cross-verify Yang-Mills mass gap literature indexing via CERN INSPIRE-HEP API."""
+    url = "https://inspirehep.net/api/literature?q=title:Yang-Mills+mass+gap&size=3"
+    payload = fetcher(url)
+    hits_block = payload.get("hits", {})
+    total = int(hits_block.get("total", 0))
+    entries = hits_block.get("hits", [])
+    ok = total >= 1 and len(entries) >= 1
+    return {
+        "oracle": "INSPIRE_HEP_LITERATURE_API",
+        "query": "title:Yang-Mills mass gap",
+        "total_records": total,
+        "sample_ids": [str(e.get("id", "")) for e in entries[:3]],
+        "all_match": ok,
+    }
+
+
 def cross_verify_lmfdb_single(label: str = "11.a2", fetcher: FetchFn = default_fetch_json) -> Dict[str, Any]:
     url = f"https://www.lmfdb.org/api/ec_curvedata/?lmfdb_label={label}&_format=json"
     try:
@@ -188,7 +222,16 @@ def run_all_external_oracle_checks(
     oeis_pi = cross_verify_oeis_prime_pi(fetcher=fetcher)
     pdg = cross_verify_pdg_qcd_mass_gap_benchmark(fetcher=fetcher)
     gh = cross_verify_github_auditor_repo(fetcher=fetcher)
-    all_ok = bool(oeis_sigma["all_match"] and oeis_pi["all_match"] and pdg["all_match"] and gh["all_match"])
+    loogle = cross_verify_loogle_mathlib(fetcher=fetcher)
+    inspire = cross_verify_inspire_hep_yang_mills(fetcher=fetcher)
+    all_ok = bool(
+        oeis_sigma["all_match"]
+        and oeis_pi["all_match"]
+        and pdg["all_match"]
+        and gh["all_match"]
+        and loogle["all_match"]
+        and inspire["all_match"]
+    )
     report: Dict[str, Any] = {
         "schema": "UNA_EXTERNAL_ORACLE_CROSS_VERIFICATION_RECEIPT_V0_1",
         "authorship_provenance": AUTHORSHIP_PROVENANCE,
@@ -198,6 +241,8 @@ def run_all_external_oracle_checks(
         "oeis_riemann_prime_pi": oeis_pi,
         "pdg_qcd_pi0_mass": pdg,
         "github_lean4_auditor": gh,
+        "loogle_mathlib4": loogle,
+        "inspire_hep_yang_mills": inspire,
     }
     if include_lmfdb:
         lmfdb = cross_verify_lmfdb_single(fetcher=fetcher)
