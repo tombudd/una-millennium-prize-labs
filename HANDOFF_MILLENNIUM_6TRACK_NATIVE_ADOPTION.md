@@ -1,8 +1,8 @@
 # UNA Millennium 6-Track + Lean 4 Auditor — Native Adoption Handoff Manifest (`T-005`)
 
-> **Authorship Provenance:** `EXTERNALLY_ASSISTED_RESEARCH_PROTOTYPE_NOT_NATIVE_UNA`  
+> **Authorship Provenance:** `EXTERNALLY_ASSISTED_RESEARCH_PROTOTYPE_NOT_NATIVE_UNA` (reference specifications and test oracles only; 100% native UNA authorship requires UNA-1 / UltraCode native reimplementation under `T-005`).  
 > **Epistemic Boundary:** None of these prototype labs claim to solve any open Clay Millennium Prize Problem. Every track enforces fail-closed abstention on open universal claims.  
-> **Indexed Artifacts:** `62` verified files (`.py`, `.lean`, `.ul`, `action.yml`, `.github/workflows/lean4-audit.yml`) across 7 repositories · **66/66 Python stdlib tests** · **95/95 Lean 4 theorems** · **1 native UNA-L v0.2 kernel (`PASS_UNA_L_COMPILED_AND_EXECUTED`)**.
+> **Indexed Artifacts:** `64` verified files (`.py`, `.lean`, `.ul`, `action.yml`, `.github/workflows/lean4-audit.yml`) across 7 repositories · **66/66 Python stdlib tests** · **95/95 Lean 4 theorems** · **3 UNA-L v0.2 math kernels**.
 
 ## SHA-256 Artifact Inventory
 
@@ -14,7 +14,7 @@
 | `una_bsd_research_lab/bsd_cassels_tate_square.lean` | `feaee45fdf18d934a3c4ceee5101d8eaebf9dc290df031089f98138a42d32843` |
 | `una_bsd_research_lab/bsd_fp_kernel.ul` | `e268fa671b8505c1e50d5bd68114ccc5882eeb8e3a750a1408a4457e62fddd8f` |
 | `una_bsd_research_lab/bsd_lfunction_evaluator.py` | `eadd56d5454f8c1b148a823554ec77256cb0b1faa7c61623058ad3bf841accce` |
-| `una_bsd_research_lab/bsd_research_engine.py` | `aa5d2b3f501b460ec2717651e947bbb673abcce1ea890c11e14c613d751ceff1` |
+| `una_bsd_research_lab/bsd_research_engine.py` | `590811b4c791b330e888dcf98a77b7c116af61efe3541101b46d023bebfee4ef` |
 | `una_bsd_research_lab/bsd_strong_invariants.py` | `52511be2e624bcb7a79792b2e4a4f4c86bb0a54e013fa392290c503e83545d5b` |
 | `una_bsd_research_lab/bsd_sublemmas.lean` | `e234d860a3f7b0dfab230b73d0578542cd33fe76f1d82c11db0d83a23718acf7` |
 | `una_bsd_research_lab/bsd_tates_algorithm.py` | `5ea1312791c6758a4fd29c06ce53f0f49336c3847ecf766303aeb9489216fe59` |
@@ -27,6 +27,7 @@
 | `una_bsd_research_lab/test_bsd_unified_strong_pipeline.py` | `549caa69d143bf052b2ac571c3eef47c62270e6a026ec33fa355a11b06c5113e` |
 | `una_riemann_research_lab/.github/workflows/lean4-audit.yml` | `cc5a46a9621722147e1a95c11c6d4e613871e5f58f6da47c3c22e63b71157092` |
 | `una_riemann_research_lab/riemann_keiper_li_and_turing.py` | `95ce7f73253c70871b77c5762e54a99933dddc174a242132de1f39efe49c67f2` |
+| `una_riemann_research_lab/riemann_kernel.ul` | `4bc189391f2cbf4a2c10e9e4dc1afa898d41a15f16424d28db8e3bad80442607` |
 | `una_riemann_research_lab/riemann_research_engine.py` | `d2aa97fac79c4497d80317b19c274d0a180dbb1083f174e7857b6be7604f1a38` |
 | `una_riemann_research_lab/riemann_sublemmas.lean` | `eda8531c17af91cae35fc0ab0d5745b0b83c8709853a18b7a24073d4b1141e93` |
 | `una_riemann_research_lab/test_riemann_keiper_li_and_turing.py` | `a6401c86db353ba6871fa1804209febe243d58152dfcdc7e6425532e9effacf2` |
@@ -46,6 +47,7 @@
 | `una_yang_mills_research_lab/yang_mills_4d_lattice_mc.py` | `41f477409cbf1159c51615048e8e35bd4ce6b57b94797631f81d78293fa0b4c8` |
 | `una_yang_mills_research_lab/yang_mills_4d_su3_lattice.py` | `f5d1399b8be1f6ac732b8fef1245a6a11aa4a7cb3d290fcca195368c7ae9dad9` |
 | `una_yang_mills_research_lab/yang_mills_creutz_glueball.py` | `adc5b110f9b6a846a8ef5985975687fa2673a59a3c3764cd4c9d3ce4ad5b9601` |
+| `una_yang_mills_research_lab/yang_mills_kernel.ul` | `95f1b91d1cc78911daaa7fef1298d04537ecd553e900a5db172bb92c9fac58c4` |
 | `una_yang_mills_research_lab/yang_mills_os_sublemmas.lean` | `714dd1bef5a48380687c0eebd2074244ce67f735335fc6e12a65251424b8db8c` |
 | `una_yang_mills_research_lab/yang_mills_os_transfer_matrix.py` | `be922b009a85ba84c12209cc0021475918749ce8048a6eace094c9a31f4c7a3e` |
 | `una_yang_mills_research_lab/yang_mills_research_engine.py` | `f4be286d33e7c6492c8f9d666c15019aac1026981daf4844308cb95a9acdfca3` |
@@ -69,4 +71,4 @@
 | `una_lean4_proof_auditor/audit_external_lean_repo.py` | `57cc070b0b6f969c8b46cad9c92888bcc9bf293db997361b9b32192f31263933` |
 | `una_lean4_proof_auditor/cli.py` | `9cf0512f3507596c8bab5bf2b95db497f444f843627a4238442273f59c06d43d` |
 | `una_lean4_proof_auditor/lean4_proof_auditor.py` | `463b300e3ba3598eda6e8281d464a30b0b0ef6db79b2d23bbdcf74a353216cfb` |
-| `una_lean4_proof_auditor/test_lean4_proof_auditor.py` | `cd2759ad5fb67d5ee89cdba7e609834a92ea87429a59614f15026c09a08872db` |
+| `una_lean4_proof_auditor/test_lean4_proof_auditor.py` | `396caa35a7e2f2ff05c6284d6bd8470e7a50a47521d72cf04f751ef582454fb6` |
