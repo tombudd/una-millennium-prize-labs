@@ -7,17 +7,17 @@
 
 ---
 
-## Complete Portfolio Overview (**62/62 Python Stdlib Tests · 95/95 Lean 4 Theorems**)
+## Complete Portfolio Overview (**66/66 Python Stdlib Tests · 95/95 Lean 4 Theorems · 1 Native UNA-L v0.2 Kernel · 7 CI Workflows**)
 
 | # | Track | Python Stdlib Tests | Lean 4 Theorems (Zero `sorryAx`) | GitHub | Google Colab |
 |---:|---|---:|---:|---|---|
-| **1** | **Strong BSD** (Zero-Lookup Ranks 0–4, $O(p)$ Tate's Algorithm, 2-Isogeny Selmer/$\mathrm{Ш}[2]$, Cassels–Tate) | **19/19** | **36/36** | [una-bsd-research-lab](https://github.com/tombudd/una-bsd-research-lab) | [Colab](https://colab.research.google.com/github/tombudd/una-bsd-research-lab/blob/main/una_bsd_research_lab.ipynb) |
+| **1** | **Strong BSD** (Zero-Lookup Ranks 0–4, $O(p)$ Tate's Algorithm, 2-Isogeny Selmer/$\mathrm{Ш}[2]$, Cassels–Tate, **UNA-L v0.2 `bsd_fp_kernel.ul`**) | **19/19** | **36/36** | [una-bsd-research-lab](https://github.com/tombudd/una-bsd-research-lab) | [Colab](https://colab.research.google.com/github/tombudd/una-bsd-research-lab/blob/main/una_bsd_research_lab.ipynb) |
 | **2** | **Riemann Hypothesis** (Keiper–Li $\lambda_1\dots\lambda_{20}$ to `9.02e-17`, $T \le 500$, Robin/Lagarias) | **9/9** | **15/15** | [una-riemann-research-lab](https://github.com/tombudd/una-riemann-research-lab) | [Colab](https://colab.research.google.com/github/tombudd/una-riemann-research-lab/blob/main/una_riemann_research_lab.ipynb) |
 | **3** | **3D Navier–Stokes** (ABC Beltrami, Taylor–Green cascade, CLM/BKM blowup) | **7/7** | **10/10** | [una-navier-stokes-research-lab](https://github.com/tombudd/una-navier-stokes-research-lab) | [Colab](https://colab.research.google.com/github/tombudd/una-navier-stokes-research-lab/blob/main/una_navier_stokes_research_lab.ipynb) |
-| **4** | **4D Yang–Mills Mass Gap** *(Unclaimed)* (OS Transfer Matrix, 2-loop $\beta_1$, 4D $SU(2)$ MC, Creutz $\chi(2,2)$ & $0^{++}$ Glueball) | **12/12** | **15/15** | [una-yang-mills-research-lab](https://github.com/tombudd/una-yang-mills-research-lab) | [Colab](https://colab.research.google.com/github/tombudd/una-yang-mills-research-lab/blob/main/una_yang_mills_research_lab.ipynb) |
+| **4** | **4D Yang–Mills Mass Gap** *(Unclaimed)* (OS Transfer Matrix, 2-loop $\beta_1$, 4D $SU(2)$ & **$SU(3)$ QCD Polyakov Lattice MC**, Creutz $\chi(2,2)$ & $0^{++}$ Glueball) | **15/15** | **15/15** | [una-yang-mills-research-lab](https://github.com/tombudd/una-yang-mills-research-lab) | [Colab](https://colab.research.google.com/github/tombudd/una-yang-mills-research-lab/blob/main/una_yang_mills_research_lab.ipynb) |
 | **5** | **P vs NP** *(Unclaimed)* (DPLL PHP UNSAT, Karp 3-Coloring, Tseitin Parity & BSW Width-Size) | **6/6** | **9/9** | [una-p-vs-np-research-lab](https://github.com/tombudd/una-p-vs-np-research-lab) | [Colab](https://colab.research.google.com/github/tombudd/una-p-vs-np-research-lab/blob/main/una_p_vs_np_research_lab.ipynb) |
 | **6** | **Hodge Conjecture** *(Unclaimed)* (Griffiths Hodge Diamonds + Cubic 4-Fold Hassett Divisors $\mathcal{C}_d$) | **6/6** | **10/10** | [una-hodge-research-lab](https://github.com/tombudd/una-hodge-research-lab) | [Colab](https://colab.research.google.com/github/tombudd/una-hodge-research-lab/blob/main/una_hodge_research_lab.ipynb) |
-| **★** | **Lean 4 Proof & Axiom Auditor** (Cheat-vector scan, `#print axioms` whitelist, signature comparator) | **4/4** | Audits all **95** + `openai/math` (11,816 files) | [una-lean4-proof-auditor](https://github.com/tombudd/una-lean4-proof-auditor) | Included in Master Dashboard |
+| **★** | **Lean 4 Proof & Axiom Auditor** (Production CLI, Composite GitHub Action wired across all 6 Clay repos, `#print axioms` whitelist) | **4/4** | Audits all **95** + `openai/math` (11,816 files) | [una-lean4-proof-auditor](https://github.com/tombudd/una-lean4-proof-auditor) | Included in Master Dashboard |
 
-- **Native Adoption Manifest (42 SHA-256-indexed files):** [HANDOFF_MILLENNIUM_6TRACK_NATIVE_ADOPTION.md](./HANDOFF_MILLENNIUM_6TRACK_NATIVE_ADOPTION.md)
+- **Native Adoption Manifest (SHA-256-indexed):** [HANDOFF_MILLENNIUM_6TRACK_NATIVE_ADOPTION.md](./HANDOFF_MILLENNIUM_6TRACK_NATIVE_ADOPTION.md)
 - **Founder Work-Item Request (`T-005`):** [T005_NATIVE_REIMPLEMENTATION_WORK_ITEM_REQUEST.md](./T005_NATIVE_REIMPLEMENTATION_WORK_ITEM_REQUEST.md)
