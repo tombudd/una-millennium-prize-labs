@@ -1,7 +1,7 @@
 # Founder Work-Item Request — Native UNA-1 / UltraCode Reimplementation of `T-005`
 
 - **Vault Task ID:** `T-005` (`vault_sha256: 0c91208b68841ab0260d34efe0da38817c73b3d226318f61db7193c2577231e6`)
-- **Staged Reference Bundle:** `/Users/tomstudio/UNA/state/audits/ultracode_preflight_candidates/millennium_6track_native_adoption_20261222/`
+- **Staged Reference Bundle:** `<local-una-workspace>/state/audits/ultracode_preflight_candidates/millennium_6track_native_adoption_20261222/`
 - **Target Consequence Lane:** `LANE_5_UNWIRED_SUBSYSTEMS_AND_LAB_PACKAGES` (non-protected lab package; `LANE_1` remains fail-closed)
 - **Governance Baseline Verified:**
   - `founder_approval_operations_v0_3.py alignment` $\to$ `PASS_ALIGNED` (16/16 checks `match: true`)
